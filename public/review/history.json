@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:10:17.933Z",
+  "updatedAt": "2026-12-08T04:15:30.261Z",
   "days": [
+    {
+      "date": "2026-12-07",
+      "status": "not_frozen",
+      "scoringVersion": "RFPP 2.7",
+      "message": "Capture ran after the scheduled games started or finished; no retrospective Top 10 has been invented.",
+      "source": {
+        "site": "https://nba-shotzone-scout.onrender.com",
+        "provider": "ParlayAPI · PrizePicks NBA",
+        "observedAt": "2026-12-08T04:15:14.000Z",
+        "providerSidesVerified": false
+      },
+      "snapshot": null,
+      "audit": null,
+      "captureChecks": [
+        {
+          "at": "2026-12-08T04:15:09.455Z",
+          "status": "not_frozen",
+          "message": "Capture ran after the scheduled games started or finished; no retrospective Top 10 has been invented."
+        }
+      ],
+      "captureAttempts": 1,
+      "observedBoard": {
+        "standardLines": 184,
+        "matchedDirections": 0,
+        "qualifiedDirections": 0,
+        "pretipGames": 0,
+        "games": 4,
+        "feedFresh": true
+      }
+    },
     {
       "date": "2026-12-06",
       "status": "not_frozen",
