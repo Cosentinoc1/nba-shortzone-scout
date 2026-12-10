@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T01:15:36.845Z",
+  "updatedAt": "2026-12-10T05:39:02.434Z",
   "days": [
+    {
+      "date": "2026-12-09",
+      "status": "not_frozen",
+      "scoringVersion": "RFPP 2.7",
+      "message": "NBA schedule contained no verifiable games. No frozen rankings.",
+      "source": {
+        "site": "https://nba-shotzone-scout.onrender.com",
+        "provider": "ParlayAPI · PrizePicks NBA",
+        "observedAt": "2026-12-10T05:38:12.000Z",
+        "providerSidesVerified": false
+      },
+      "snapshot": null,
+      "audit": null,
+      "captureChecks": [
+        {
+          "at": "2026-12-10T05:38:41.439Z",
+          "status": "not_frozen",
+          "message": "NBA schedule contained no verifiable games. No frozen rankings."
+        }
+      ],
+      "captureAttempts": 1,
+      "observedBoard": {
+        "standardLines": 1010,
+        "matchedDirections": 0,
+        "qualifiedDirections": 0,
+        "pretipGames": 0,
+        "games": 0,
+        "feedFresh": true
+      }
+    },
     {
       "date": "2026-12-08",
       "status": "no_qualified",
