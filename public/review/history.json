@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T07:21:19.610Z",
+  "updatedAt": "2026-12-16T22:35:53.816Z",
   "days": [
     {
       "date": "2026-12-16",
-      "status": "no_qualified",
+      "status": "not_frozen",
       "scoringVersion": "RFPP 2.7",
-      "message": "No eligible ranked pre-tip picks among 862 observed lines / 1724 scored directions; not a 0% result.",
+      "message": "Pregame capture failed (The operation was aborted due to timeout). Retry scheduled; no picks or result percentage can be claimed.",
       "source": {
         "site": "https://nba-shotzone-scout.onrender.com",
-        "provider": "ParlayAPI · PrizePicks NBA",
-        "observedAt": "2026-12-16T07:20:05.000Z",
+        "provider": "NBA Scout /api/picks",
+        "observedAt": "2026-12-16T22:35:25.787Z",
         "providerSidesVerified": false
       },
       "snapshot": null,
@@ -20,9 +20,14 @@
           "at": "2026-12-16T07:20:53.444Z",
           "status": "no_qualified",
           "message": "No eligible ranked pre-tip picks among 862 observed lines / 1724 scored directions; not a 0% result."
+        },
+        {
+          "at": "2026-12-16T22:35:25.787Z",
+          "status": "not_frozen",
+          "message": "Pregame capture failed (The operation was aborted due to timeout). Retry scheduled; no picks or result percentage can be claimed."
         }
       ],
-      "captureAttempts": 1,
+      "captureAttempts": 2,
       "observedBoard": {
         "standardLines": 862,
         "matchedDirections": 1724,
