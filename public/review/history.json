@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T00:24:26.063Z",
+  "updatedAt": "2026-12-18T19:40:05.357Z",
   "days": [
+    {
+      "date": "2026-12-18",
+      "status": "not_frozen",
+      "scoringVersion": "RFPP 2.7",
+      "message": "Pregame capture failed (HTTP 503 from /api/picks). Retry scheduled; no picks or result percentage can be claimed.",
+      "source": {
+        "site": "https://nba-shotzone-scout.onrender.com",
+        "provider": "NBA Scout /api/picks",
+        "observedAt": "2026-12-18T19:40:05.048Z",
+        "providerSidesVerified": false
+      },
+      "snapshot": null,
+      "audit": null,
+      "captureChecks": [
+        {
+          "at": "2026-12-18T19:40:05.048Z",
+          "status": "not_frozen",
+          "message": "Pregame capture failed (HTTP 503 from /api/picks). Retry scheduled; no picks or result percentage can be claimed."
+        }
+      ],
+      "captureAttempts": 1,
+      "observedBoard": null
+    },
     {
       "date": "2026-12-17",
       "status": "no_qualified",
