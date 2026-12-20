@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T22:00:23.057Z",
+  "updatedAt": "2026-12-20T01:48:26.165Z",
   "days": [
     {
       "date": "2026-12-19",
       "status": "no_qualified",
       "scoringVersion": "RFPP 2.7",
-      "message": "No eligible ranked pre-tip picks among 309 observed lines / 586 scored directions; not a 0% result.",
+      "message": "No eligible ranked pre-tip picks among 658 observed lines / 288 scored directions; not a 0% result.",
       "source": {
         "site": "https://nba-shotzone-scout.onrender.com",
         "provider": "ParlayAPI · PrizePicks NBA",
-        "observedAt": "2026-12-19T21:59:13.000Z",
+        "observedAt": "2026-12-20T01:47:22.000Z",
         "providerSidesVerified": false
       },
       "snapshot": null,
@@ -25,14 +25,19 @@
           "at": "2026-12-19T21:59:55.374Z",
           "status": "no_qualified",
           "message": "No eligible ranked pre-tip picks among 309 observed lines / 586 scored directions; not a 0% result."
+        },
+        {
+          "at": "2026-12-20T01:48:05.762Z",
+          "status": "no_qualified",
+          "message": "No eligible ranked pre-tip picks among 658 observed lines / 288 scored directions; not a 0% result."
         }
       ],
-      "captureAttempts": 2,
+      "captureAttempts": 3,
       "observedBoard": {
-        "standardLines": 309,
-        "matchedDirections": 586,
+        "standardLines": 658,
+        "matchedDirections": 288,
         "qualifiedDirections": 0,
-        "pretipGames": 4,
+        "pretipGames": 1,
         "games": 4,
         "feedFresh": true
       }
